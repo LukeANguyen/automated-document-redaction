@@ -1,0 +1,14 @@
+Patient Intake Form (Synthetic Test Data)
+-------------------------------------------
+Name: Jordan Rivera
+DOB: 1994-07-19
+SSN: 123-45-6789
+Email: jordan.rivera@example.com
+Phone: (805) 555-0192
+Portal IP: 203.0.113.42
+Card on file: 4111-1111-1111-1111
+
+Notes:
+Secondary contact email is j.rivera+billing@example.org or +1 805-555-0148.
+Alternate DOB notation: July 19, 1994.
+Non-PII reference order ID: ORD-2026-0049182736.

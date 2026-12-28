@@ -1,0 +1,43 @@
+{
+  "name": "automated-document-redaction",
+  "version": "1.0.0",
+  "description": "Cloud-native document PII detection and redaction platform built with Node.js, AWS Lambda, S3, SQS, and DynamoDB.",
+  "type": "module",
+  "main": "src/index.js",
+  "bin": {
+    "doc-redact": "src/cli/redact.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "start": "node src/cli/redact.js",
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "lint": "eslint .",
+    "check": "npm run lint && npm test",
+    "benchmark": "node benchmarks/benchmark.js"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.1197.0",
+    "@aws-sdk/client-s3": "^3.1197.0",
+    "@aws-sdk/client-sqs": "^3.1197.0",
+    "@aws-sdk/lib-dynamodb": "^3.1197.0",
+    "pdf-lib": "^1.17.1",
+    "unpdf": "^3.1.0"
+  },
+  "devDependencies": {
+    "eslint": "^10.17.0"
+  },
+  "keywords": [
+    "pii",
+    "redaction",
+    "aws-lambda",
+    "sqs",
+    "s3",
+    "dynamodb",
+    "nodejs",
+    "serverless"
+  ],
+  "license": "MIT"
+}

@@ -1,0 +1,4 @@
+id,name,email,phone,ssn,dob,ip_address,notes
+1001,Jordan Rivera,jordan.rivera@example.com,(805) 555-0192,123-45-6789,1994-07-19,198.51.100.14,"Verified, card 4111-1111-1111-1111"
+1002,Alex Kim,alex.kim@example.org,805-555-0177,234-56-7890,03/14/1988,192.0.2.88,"Callback at +1 805.555.0123"
+1003,Samira Patel,samira.patel@example.net,805 555 0161,345-67-8901,"November 2, 1991",203.0.113.9,No card stored
