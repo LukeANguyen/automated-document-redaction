@@ -15,3 +15,4 @@ export {
   redactText,
   resolveOverlaps,
 } from './core/redactor.js';
+export { redactDocument, resolveFormat } from './formats/index.js';
