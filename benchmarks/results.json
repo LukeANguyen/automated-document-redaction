@@ -1,0 +1,36 @@
+{
+  "generatedAt": "2026-12-28T01:09:39.238Z",
+  "environment": {
+    "nodeVersion": "v24.16.0",
+    "platform": "win32 x64",
+    "cpuModel": "AMD Ryzen 5 8640HS w/ Radeon 760M Graphics     ",
+    "cpuCount": 12
+  },
+  "corpus": {
+    "documents": 200,
+    "sectionsPerDocument": 12,
+    "totalBytes": 968919,
+    "totalMB": 0.924,
+    "totalFindings": 14400,
+    "parityVerified": true
+  },
+  "cpuRegexBenchmark": {
+    "iterations": 5,
+    "baselineMedianMs": 43.84,
+    "optimizedMedianMs": 27.75,
+    "baselineDocsPerSec": 4562.1,
+    "optimizedDocsPerSec": 7207.7,
+    "optimizedThroughputMBPerSec": 33.3,
+    "timeReductionPct": 36.71,
+    "speedupFactor": 1.58
+  },
+  "asyncPipelineBenchmark": {
+    "documents": 40,
+    "simulatedIoMsPerDoc": 6,
+    "concurrency": 4,
+    "sequentialBaselineMs": 1131.95,
+    "asyncOptimizedMs": 259.52,
+    "timeReductionPct": 77.07,
+    "speedupFactor": 4.36
+  }
+}
